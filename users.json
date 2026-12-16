@@ -1,0 +1,35 @@
+[
+  {
+    "id": "asha",
+    "name": "Asha",
+    "role": "finance analyst",
+    "teams": [
+      "finance"
+    ]
+  },
+  {
+    "id": "ben",
+    "name": "Ben",
+    "role": "support agent",
+    "teams": [
+      "support"
+    ]
+  },
+  {
+    "id": "chloe",
+    "name": "Chloe",
+    "role": "HR partner",
+    "teams": [
+      "hr"
+    ]
+  },
+  {
+    "id": "dev",
+    "name": "Dev",
+    "role": "operations manager",
+    "teams": [
+      "finance",
+      "support"
+    ]
+  }
+]

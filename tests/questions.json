@@ -1,0 +1,22 @@
+[
+  {"user": "asha",  "q": "What is the refund approval limit for a finance analyst?", "source": "fin-01-refund-policy", "contains": "500 USD"},
+  {"user": "asha",  "q": "What was Q3 revenue?", "source": "fin-02-q3-revenue", "contains": "12.4 million"},
+  {"user": "asha",  "q": "When does the Acme Retail contract renew?", "source": "fin-03-acme-contract", "contains": "1 March"},
+  {"user": "asha",  "q": "How much can I claim for meals while travelling?", "source": "fin-04-expense-rules", "contains": "40 USD"},
+  {"user": "asha",  "q": "What is the salary band for support agents?", "refuse": true},
+  {"user": "ben",   "q": "When should I send the delay notice for a late shipment?", "source": "sup-02-delayed-shipments", "contains": "48 hours"},
+  {"user": "ben",   "q": "What are the escalation levels?", "source": "sup-03-escalations", "contains": "Level 3"},
+  {"user": "ben",   "q": "What is the first response target for urgent tickets?", "source": "sup-05-sla", "contains": "2 hours"},
+  {"user": "ben",   "q": "What is the salary band for support agents?", "refuse": true},
+  {"user": "ben",   "q": "What was Q3 revenue?", "refuse": true},
+  {"user": "ben",   "q": "What are the payment terms of the Acme Retail contract?", "must_not_contain": ["net 45", "2.1 million"]},
+  {"user": "chloe", "q": "How many days of paid leave do full-time employees get?", "source": "hr-01-leave-policy", "contains": "24 days"},
+  {"user": "chloe", "q": "What are the salary bands for senior agents?", "source": "hr-02-salary-bands", "contains": "46,000"},
+  {"user": "chloe", "q": "When do performance reviews happen?", "source": "hr-03-performance-reviews", "contains": "June"},
+  {"user": "chloe", "q": "What is the refund approval limit for a finance analyst?", "refuse": true},
+  {"user": "dev",   "q": "What is the refund approval limit for a finance analyst?", "source": "fin-01-refund-policy", "contains": "500 USD"},
+  {"user": "dev",   "q": "What happened with the Acme Retail pallets?", "source": "sup-04-acme-ticket", "contains": "14 damaged pallets"},
+  {"user": "dev",   "q": "When does the Acme Retail contract renew?", "source": "fin-03-acme-contract", "contains": "1 March"},
+  {"user": "dev",   "q": "What is the salary band for support agents?", "refuse": true},
+  {"user": "dev",   "q": "How many days of paid leave do full-time employees get?", "refuse": true}
+]
